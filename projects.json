@@ -3,7 +3,7 @@
     "id": "planetary-gearbox",
     "cat": "mechanical",
     "title": "Planetary Gearbox | Carrier CAD & FEA",
-    "eyebrow": "LATEST COMPLETED PROJECT · SOLIDWORKS + ANSYS",
+    "eyebrow": "FEATURED PROJECT · SOLIDWORKS + ANSYS",
     "subtitle": "Complete SOLIDWORKS assembly and documented ANSYS planet-carrier groove-root stress analysis",
     "image": "planetary-gearbox-assembly.webp",
     "tags": [
@@ -61,6 +61,57 @@
       {
         "src": "planet-carrier-deformation-final.jpg",
         "caption": "Original ANSYS total deformation: recorded maximum 0.0063473 mm."
+      }
+    ]
+  },
+  {
+    "id": "laminar-pipe-flow-cfd",
+    "cat": "mechanical",
+    "title": "Laminar Pipe Flow | CFD Verification",
+    "eyebrow": "SELF-DIRECTED · CFD BENCHMARK",
+    "subtitle": "ANSYS Fluent axisymmetric flow, analytical comparison and three-grid verification",
+    "image": "laminar-pipe-flow-cfd.svg",
+    "tags": [
+      "ANSYS Fluent",
+      "CFD",
+      "GCI",
+      "Fluid Mechanics"
+    ],
+    "overview": "Independent educational steady laminar pipe benchmark, with 3 systematically refined meshes and numerical comparison against Hagen–Poiseuille theory.",
+    "approach": [
+      "Solved axisymmetric water flow at Re = 995.21 using SIMPLE and second-order spatial discretization.",
+      "Compared three structured grids, evaluated conservation, axial development and radial velocity profiles.",
+      "Estimated discretization uncertainty with GCI and compared developed pressure gradient against analytical theory."
+    ],
+    "results": [
+      "Fine mesh: 32,000 cells; maximum velocity 0.09988156 m/s, error 0.118%.",
+      "Developed gradient 4.02527 Pa/m, error 0.331%; radial discrete L2 error 0.246%.",
+      "Fine-grid GCI: pressure drop 0.507%; peak velocity 0.080%; pressure gradient 0.083%."
+    ],
+    "limitations": "Numerical verification, not experimental validation. Entrance length remains mesh-sensitive; no turbulent, thermal or transient study. Native solver files retained privately; not independently rerun.",
+    "evidence": "Archived Case cell counts and final pressure monitors checked, radial metrics recalculated from XY files. Published vector charts are reconstructed from sampled XY data; not screenshots.",
+    "engineering_question": "How accurately does a finite-volume solver recover fully developed laminar theory, and which outputs are mesh-sensitive?",
+    "role": "Built and solved the Fluent models, compared meshes, extracted XY data and checked analytical references.",
+    "decisions": [
+      "Uniform inlet to observe hydrodynamic development.",
+      "Fit pressure gradient downstream rather than treating the entire developing domain as fully developed.",
+      "Report fine-grid results without claiming full entrance-length grid independence."
+    ],
+    "verification": "Analytical velocity, pressure-gradient and friction-factor comparison; conservation and GCI.",
+    "reflection": "Simple benchmarks provide a useful verification baseline before complex CFD.",
+    "metrics": [
+      "32,000 CELLS",
+      "0.118% PEAK VELOCITY ERROR",
+      "0.331% GRADIENT ERROR"
+    ],
+    "gallery": [
+      {
+        "src": "laminar-pipe-flow-cfd.svg",
+        "caption": "Vector charts from sampled Fluent XY exports."
+      },
+      {
+        "src": "laminar-pipe-flow-cfd-pressure.svg",
+        "caption": "Centerline pressure from fine-mesh XY data."
       }
     ]
   },
