@@ -112,6 +112,10 @@
       {
         "src": "laminar-pipe-flow-cfd-pressure.svg",
         "caption": "Centerline pressure from fine-mesh XY data."
+      },
+      {
+        "src": "laminar-pipe-flow-cfd-mesh.webp",
+        "caption": "Actual Fluent mesh export, cropped and downsampled."
       }
     ]
   },
