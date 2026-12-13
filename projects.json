@@ -65,6 +65,53 @@
     ]
   },
   {
+    "id": "steel-balustrade-anchorage",
+    "cat": "mechanical",
+    "title": "Steel Balustrade | Nonlinear FEA & Concrete Anchorage",
+    "eyebrow": "NEW · SELF-DIRECTED NONLINEAR FEA",
+    "subtitle": "SHS steel post, four M12 anchors and C30/37 concrete; contact troubleshooting, mesh sensitivity and stress recovery.",
+    "image": "steel-balustrade-anchorage.svg",
+    "tags": [
+      "ANSYS 2025 R2",
+      "Nonlinear FEA",
+      "APDL",
+      "Contact Mechanics"
+    ],
+    "overview": "Independent preliminary numerical investigation of one steel balustrade post and concrete anchorage load case. Not an EMT product test, employer project or safety certification.",
+    "approach": [
+      "Corrected contact and constraint issues and checked solver material transfer.",
+      "Compared 15, 12 and 8 mm local mesh settings under Student licence constraints.",
+      "Compared extrapolated and non-extrapolated stress recovery using ERESX,NO; examined concrete principal stress and two paths."
+    ],
+    "results": [
+      "Maximum displacement 7.4756 mm; support reaction 824.13 N; moment 1.1494 kN·m.",
+      "Post unaveraged von Mises: 361.28 MPa extrapolated and 191.66 MPa without extrapolation; reported plastic strain zero.",
+      "Concrete tensile hotspot 42.126 MPa unaveraged; Path 3/4 maxima 3.9185/9.0114 MPa."
+    ],
+    "limitations": "No physical test, verified anchor resistance, weld check, serviceability approval or controlled local stress convergence. Bonded anchorage and linear elastic concrete do not model cracking or pull-out.",
+    "evidence": "Author report and original solver screenshots underpin recorded values. Published cover is a schematic, not an ANSYS contour. Text report is adapted from the four-page report; original binary and solver files remain private.",
+    "engineering_question": "How do contact assumptions and stress recovery affect a preliminary steel post and concrete anchorage FEA?",
+    "role": "Self-directed CAD/FEA training, contact setup, material definition, troubleshooting and result interpretation.",
+    "decisions": [
+      "Preserve both stress recovery values.",
+      "Identify concrete tensile hotspots as unresolved rather than claiming safety.",
+      "Keep the study as a preliminary benchmark."
+    ],
+    "verification": "Displacement changed 0.035% from 12 to 8 mm local mesh; global mesh also changed. Reaction and displacement unchanged after ERESX,NO. Local stress convergence not established.",
+    "reflection": "Converged displacement and low reported integration-point stress do not establish connection safety. Anchor demand, resistance and weld capacity require separate checks.",
+    "metrics": [
+      "7.4756 mm DISPLACEMENT",
+      "824.13 N REACTION",
+      "42.126 MPa CONCRETE HOTSPOT"
+    ],
+    "gallery": [
+      {
+        "src": "steel-balustrade-anchorage.svg",
+        "caption": "Illustrative schematic with reported ANSYS values, not a solver screenshot."
+      }
+    ]
+  },
+  {
     "id": "laminar-pipe-flow-cfd",
     "cat": "mechanical",
     "title": "Laminar Pipe Flow | CFD Verification",
