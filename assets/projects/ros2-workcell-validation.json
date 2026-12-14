@@ -1,0 +1,30 @@
+{
+  "result": "PASS",
+  "ros_distro": "jazzy",
+  "middleware": "rmw_fastrtps_cpp",
+  "distinct_ros_processes": 4,
+  "nodes": [
+    "portfolio_dds_test_observer",
+    "portfolio_kinematic_executor",
+    "portfolio_planar_vision",
+    "portfolio_synthetic_camera",
+    "portfolio_task_planner"
+  ],
+  "trajectory_points": 572,
+  "joint_state_messages": 572,
+  "events": [
+    "grip",
+    "release",
+    "unlock_vacuum",
+    "lock_parallel",
+    "jaw_grip",
+    "jaw_release"
+  ],
+  "vision_status_counts": {
+    "no_target": 3,
+    "ambiguous": 3,
+    "accepted": 5
+  },
+  "verified_sim_mode": "offline_no_actuation",
+  "transport": "Fast DDS shared memory"
+}
