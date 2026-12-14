@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Vision-guided workcell ROS 2 simulation</title><desc id="desc">Original schematic of an industrial arm, two tooling stations, a camera and the four ROS nodes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#132c36"/><stop offset="1" stop-color="#21464d"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#adc6cd" stroke-opacity=".16"/></pattern></defs>
+<rect width="960" height="540" rx="28" fill="url(#bg)"/><rect x="28" y="130" width="904" height="306" rx="15" fill="url(#grid)" stroke="#70969c" stroke-opacity=".45"/>
+<g fill="#eaf7f6" font-family="system-ui,sans-serif"><text x="40" y="55" letter-spacing="3.3" font-size="16" fill="#6ef0cf" font-weight="680">ROBOTIC WORKCELL • ROS 2 JAZZY</text><text x="40" y="102" font-size="40" font-weight="720">See, plan, pick, change tools</text></g>
+<path d="M106 374 L815 374 L866 411 L159 411 Z" fill="#244751" stroke="#70969c" stroke-width="2"/>
+<path d="M435 375V350H512V375M454 348V327H493V348" fill="#5c8c91" stroke="#a3d8d0" stroke-width="2"/>
+<path d="M474 329 L482 283 L389 249 L473 199 L548 236 L589 275" fill="none" stroke="#6be7c4" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#e8fff5" stroke="#2d6c6d" stroke-width="3"><circle cx="482" cy="283" r="13"/><circle cx="389" cy="249" r="14"/><circle cx="473" cy="199" r="13"/><circle cx="548" cy="236" r="12"/><circle cx="589" cy="275" r="11"/></g>
+<path d="M592 282v31m-30 0h62m-54 2v12m46-12v12" fill="none" stroke="#f4ba66" stroke-width="7" stroke-linecap="round"/><rect x="557" y="344" width="75" height="29" rx="5" fill="#68a1eb"/>
+<g fill="#475e69" stroke="#87a9ac" stroke-width="2"><path d="M191 373v-42h93v42m-93-42h-13v-11h120v11h-14"/><path d="M748 373v-42h73v42m-73-42h-13v-11h100v11h-14"/></g>
+<path d="M250 320v-24m-23 0h46" stroke="#f4ba66" stroke-width="6"/><path d="M773 317v-27h23v27m-30 0v-10m36 10v-10" fill="none" stroke="#e1edd0" stroke-width="6"/>
+<path d="M816 180h-94v15" fill="none" stroke="#90c2c3" stroke-width="5"/><rect x="695" y="189" width="53" height="24" rx="5" fill="#badde1"/><path d="M711 214l-75 129m92-129l59 120" stroke="#79cfc6" fill="none" stroke-dasharray="5 6" opacity=".8"/>
+<g font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#c1dfdf"><text x="183" y="394">VACUUM DOCK</text><text x="724" y="394">JAW DOCK</text><text x="668" y="160">SYNTHETIC CAMERA</text><text x="46" y="459">4 ROS PROCESSES</text><text x="287" y="459">572 VERIFIED STATES</text><text x="567" y="459">6 ORDERED EVENTS</text><text x="46" y="506" fill="#6ef0cf" font-size="15" letter-spacing="1.8">SIMULATION ONLY • ORIGINAL SYSTEM SCHEMATIC</text></g></svg>
