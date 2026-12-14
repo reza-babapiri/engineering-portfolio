@@ -70,7 +70,7 @@
     "title": "Steel Balustrade | Nonlinear FEA & Concrete Anchorage",
     "eyebrow": "NEW · SELF-DIRECTED NONLINEAR FEA",
     "subtitle": "SHS steel post, four M12 anchors and C30/37 concrete; contact troubleshooting, mesh sensitivity and stress recovery.",
-    "image": "steel-balustrade-anchorage.svg",
+    "image": "balustrade-cad.webp",
     "tags": [
       "ANSYS 2025 R2",
       "Nonlinear FEA",
@@ -89,7 +89,7 @@
       "Concrete tensile hotspot 42.126 MPa unaveraged; Path 3/4 maxima 3.9185/9.0114 MPa."
     ],
     "limitations": "No physical test, verified anchor resistance, weld check, serviceability approval or controlled local stress convergence. Bonded anchorage and linear elastic concrete do not model cracking or pull-out.",
-    "evidence": "Author report and original solver screenshots underpin recorded values. Published cover is a schematic, not an ANSYS contour. Text report is adapted from the four-page report; original binary and solver files remain private.",
+    "evidence": "Cover rendered directly from the original Luxury_Balustrade_Rev00.step CAD geometry using a conventional geometry renderer; colours are illustrative. Six author-supplied ANSYS screenshots, resized/compressed for web, document the single-post submodel. No AI-generated images. Text report adapted from the four-page author report; solver files remain private.",
     "engineering_question": "How do contact assumptions and stress recovery affect a preliminary steel post and concrete anchorage FEA?",
     "role": "Self-directed CAD/FEA training, contact setup, material definition, troubleshooting and result interpretation.",
     "decisions": [
@@ -106,8 +106,32 @@
     ],
     "gallery": [
       {
-        "src": "steel-balustrade-anchorage.svg",
-        "caption": "Illustrative schematic with reported ANSYS values, not a solver screenshot."
+        "src": "balustrade-cad.webp",
+        "caption": "Full original Rev00 CAD geometry, rendered directly from the STEP model. Colours are illustrative; no generative imagery."
+      },
+      {
+        "src": "balustrade-ansys-mesh.webp",
+        "caption": "Original ANSYS screenshot: mesh around the post, base plate and concrete."
+      },
+      {
+        "src": "balustrade-ansys-deformation.webp",
+        "caption": "Original ANSYS screenshot: final total deformation, 7.4756 mm."
+      },
+      {
+        "src": "balustrade-ansys-stress.webp",
+        "caption": "Original ANSYS screenshot: post von Mises stress, 191.66 MPa without extrapolation."
+      },
+      {
+        "src": "balustrade-ansys-concrete.webp",
+        "caption": "Original ANSYS screenshot: concrete tensile hotspot, 42.126 MPa."
+      },
+      {
+        "src": "balustrade-ansys-path-axial.webp",
+        "caption": "Original ANSYS Path 3 chart: peak 3.9185 MPa."
+      },
+      {
+        "src": "balustrade-ansys-path-transverse.webp",
+        "caption": "Original ANSYS Path 4 chart: peak 9.0114 MPa; missing initial samples are not zero stress."
       }
     ]
   },
