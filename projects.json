@@ -1034,5 +1034,92 @@
         "caption": "Original vector summary derived from recorded ANSYS results; not an ANSYS screenshot."
       }
     ]
-  }
+  },
+{
+  "id": "v6-engine",
+  "cat": "automotive",
+  "title": "V6 Engine | Design, Kinematics & FEA",
+  "eyebrow": "SOLIDWORKS 2026 + ANSYS MECHANICAL 2025 R2",
+  "subtitle": "Six-cylinder assembly, native motion studies and reference-load structural FEA.",
+  "image": "v6/10_Colored_Assembly_Clean.png",
+  "tags": [
+    "SolidWorks",
+    "Motion Study",
+    "ANSYS",
+    "FEA"
+  ],
+  "overview": "Educational tutorial-based V6 long-block assembly extended with colored material appearances, conceptual valve and camshaft components, native motion studies, and reference-load static structural FEA of the connecting rod and cylinder head.",
+  "approach": [
+    "Developed six-cylinder CAD assembly and modeled port and valve geometry.",
+    "Exported native exploded and crank-slider motion studies.",
+    "Imported actual STEP geometries into ANSYS Mechanical and solved three mesh sizes per component."
+  ],
+  "results": [
+    "56 assembly components; six cylinders; two native animation exports.",
+    "Connecting rod: 10 kN reference force, 83.65 MPa peak stress and 0.02197 mm max displacement at nominal 2 mm mesh.",
+    "Head: 1 MPa reference pressure, 18.75 MPa peak stress and 0.05913 mm max displacement at nominal 6 mm mesh."
+  ],
+  "limitations": "Educational reference-load analysis, not validated engine loading or production design. Peak stresses are not mesh-converged; actual valve timing, bolt and pin contact, thermal and cyclic loads require further work.",
+  "evidence": "Eleven native screenshots and two MP4 conversions of actual SolidWorks animations, including mesh/load setup and ANSYS Mechanical contour results.",
+  "engineering_question": "How can a V6 CAD assembly and crank-slider mechanism be documented and selected components investigated under reference structural loads?",
+  "role": "Self-directed educational engineering portfolio study supported by CAD and CAE scripting.",
+  "decisions": [
+    "Use native CAD evidence and preserve the original source assembly.",
+    "Choose reference load cases for exploratory comparison rather than representing real combustion forces.",
+    "Run three global mesh levels per component."
+  ],
+  "verification": "Six ANSYS static solves completed; displacement values were relatively insensitive to mesh refinement, but peak stress was not converged.",
+  "reflection": "Document all idealized boundary conditions and distinguish virtual kinematic studies from verified production engine behavior.",
+  "metrics": [
+    "56 ASSEMBLY COMPONENTS",
+    "2 FEA COMPONENTS",
+    "6 STATIC MESH RUNS"
+  ],
+  "gallery": [
+    {
+      "src": "v6/10_Colored_Assembly_Clean.png",
+      "caption": "CAD assembly - Native SolidWorks assembly; colored material appearances."
+    },
+    {
+      "src": "v6/11_Colored_Exploded_Clean.png",
+      "caption": "Exploded view - Explode/collapse sequence displaying the major components."
+    },
+    {
+      "src": "v6/12_Colored_Mechanism_Clean.png",
+      "caption": "Internal mechanism - Native motion study with crank and piston motion."
+    },
+    {
+      "src": "v6/01_Rod_Mesh_Screenshot.png",
+      "caption": "Connecting rod: mesh - Final nominal 2 mm mesh; 63,278 nodes."
+    },
+    {
+      "src": "v6/02_Rod_Loads_Screenshot.png",
+      "caption": "Connecting rod: boundary conditions - Big-end bore fixture and 10 kN tensile reference load."
+    },
+    {
+      "src": "v6/03_Rod_Stress_Screenshot.png",
+      "caption": "Connecting rod: equivalent stress - 83.65 MPa peak at the finest sampled mesh."
+    },
+    {
+      "src": "v6/04_Rod_Deformation_Screenshot.png",
+      "caption": "Connecting rod: total deformation - 0.02197 mm maximum, under the stated reference load."
+    },
+    {
+      "src": "v6/05_Head_Mesh_Screenshot.png",
+      "caption": "Cylinder head: mesh - Final nominal 6 mm mesh; 47,621 nodes."
+    },
+    {
+      "src": "v6/06_Head_Loads_Screenshot.png",
+      "caption": "Cylinder head: boundary conditions - 1 MPa on the three recess floors; fixed end faces."
+    },
+    {
+      "src": "v6/07_Head_Stress_Screenshot.png",
+      "caption": "Cylinder head: equivalent stress - 18.75 MPa peak at the finest sampled mesh."
+    },
+    {
+      "src": "v6/08_Head_Deformation_Screenshot.png",
+      "caption": "Cylinder head: total deformation - 0.05913 mm maximum under the reference pressure."
+    }
+  ]
+}
 ]
