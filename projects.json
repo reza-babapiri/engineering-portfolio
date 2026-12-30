@@ -345,44 +345,6 @@
     ]
   },
   {
-    "id": "electrohydraulic-test-bench",
-    "cat": "control",
-    "title": "Electrohydraulic Test Bench | Closed-Loop PID Control",
-    "eyebrow": "EDUCATIONAL CONCEPT - HYDRAULICS & PID",
-    "subtitle": "Conceptual hydraulic circuit and sensor feedback architecture",
-    "image": "electrohydraulic-pid-schematic.png",
-    "tags": [
-      "Hydraulics",
-      "PID control",
-      "PLC / HMI",
-      "Instrumentation",
-      "DAQ"
-    ],
-    "overview": "AI-assisted educational diagrams for learning; neither company drawings nor an implemented or tested machine.",
-    "approach": [
-      "Illustrate hydraulic power and mechanical actuation.",
-      "Map reference, sensor measurement, PID and valve command.",
-      "Distinguish ordinary control from independent safety functions."
-    ],
-    "results": [
-      "Two functional schematics and an illustrative force-error example; no measured or simulated performance."
-    ],
-    "limitations": "No component selection, wiring, pressure settings, tuning, implementation, physical testing or safety validation.",
-    "role": "Personal technical learning and interview preparation using AI-assisted schematic documentation.",
-    "evidence": "Two educational schematics, no employer drawings.",
-    "engineering_question": "How do hydraulic actuation, sensors and a closed-loop controller interact during a conceptual component test?",
-    "gallery": [
-      {
-        "src": "electrohydraulic-pid-schematic.png",
-        "caption": "Functional PID and feedback architecture."
-      },
-      {
-        "src": "hydraulic-test-bench-schematic.png",
-        "caption": "Conceptual hydraulic circuit."
-      }
-    ]
-  },
-  {
     "id": "buck",
     "cat": "control",
     "title": "Buck Converter | Cascaded PI Control",
