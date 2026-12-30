@@ -1,5 +1,53 @@
 [
   {
+    "id": "screw-conveyor-inventor",
+    "cat": "mechanical",
+    "title": "Screw Conveyor | Mechanical Assembly & Clearance Verification",
+    "eyebrow": "AUTODESK INVENTOR · CONCEPT ASSEMBLY",
+    "subtitle": "48 occurrences, general arrangement drawing, BOM and 12 sampled rotor positions with zero detected interference.",
+    "image": "inventor-screw-conveyor-assembly.png",
+    "tags": [
+      "Autodesk Inventor 2027",
+      "Parametric CAD",
+      "Assembly",
+      "Interference Analysis",
+      "BOM"
+    ],
+    "overview": "Educational concept, completed with AI-assisted CAD automation. Actual Inventor native CAD model and geometric checks; not production-ready or physically tested.",
+    "approach": [
+      "Corrected cover plane and axis constraints and adjusted rotor axial position.",
+      "Extended shaft and added mounting holes; created bearing, motor, coupling, guard, supports and fastener envelopes.",
+      "Produced native GA drawing and BOM."
+    ],
+    "results": [
+      "48 assembly occurrences; 14 distinct part files.",
+      "12 verified rotor orientations at 30-degree intervals: zero solid interferences at every sample."
+    ],
+    "limitations": "No physical testing, rated component selection, stress/deflection, motor sizing, capacity, continuous dynamic motion validation, or machinery safety certification.",
+    "evidence": "Actual Autodesk Inventor exported views and original drawing sheet.",
+    "engineering_question": "Can the screw rotor and conceptual drive/support components occupy the intended digital assembly without solid overlap at sampled orientations?",
+    "role": "Self-directed CAD training with AI-assisted assembly completion and geometric verification.",
+    "metrics": [
+      "48 OCCURRENCES",
+      "12 ROTOR ORIENTATIONS",
+      "0 INTERFERENCES AT SAMPLED POSITIONS"
+    ],
+    "gallery": [
+      {
+        "src": "inventor-screw-conveyor-assembly.png",
+        "caption": "Direct Inventor export of complete assembly."
+      },
+      {
+        "src": "inventor-screw-conveyor-internal.png",
+        "caption": "Actual internal rotor layout with housing hidden."
+      },
+      {
+        "src": "inventor-screw-conveyor-ga.png",
+        "caption": "Native general arrangement drawing."
+      }
+    ]
+  },
+  {
     "id": "planetary-gearbox",
     "cat": "mechanical",
     "title": "Planetary Gearbox | Carrier CAD & FEA",
